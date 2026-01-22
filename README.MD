@@ -1,0 +1,3 @@
+A Deep-learning Music Genre Classifier REST API that takes an mp3 file as input and outputs the predicted genre as a JSON object.
+A CNN model was utilized with thorough optimizations done to its stride value to achieve industry-level accuracy for audio processing, which was 89%.
+The REST API was developed using Flask which utilizes a POST operation to transfer the file to the server's database and the genre processed from the audio file using a pickle file of the CNN model is returned as the output
